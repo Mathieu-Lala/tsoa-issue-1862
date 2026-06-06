@@ -14,7 +14,7 @@
   "dependencies": {
     "express": "^5.2.1",
     "json-schema": "^0.4.0",
-    "tsoa": "^6.6.0"
+    "tsoa": "^v7.0.0-alpha.0"
   },
   "devDependencies": {
     "@tsconfig/node24": "^24.0.4",
