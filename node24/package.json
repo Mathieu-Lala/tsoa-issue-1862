@@ -12,9 +12,11 @@
   },
   "author": "",
   "dependencies": {
+    "@tsoa/cli": "file:../.tmp/tsoa-tarballs/tsoa-cli-7.0.0-alpha.0.tgz",
+    "@tsoa/runtime": "file:../.tmp/tsoa-tarballs/tsoa-runtime-7.0.0-alpha.0.tgz",
     "express": "^5.2.1",
     "json-schema": "^0.4.0",
-    "tsoa": "^v7.0.0-alpha.0"
+    "tsoa": "file:../.tmp/tsoa-tarballs/tsoa-7.0.0-alpha.0.tgz"
   },
   "devDependencies": {
     "@tsconfig/node24": "^24.0.4",
