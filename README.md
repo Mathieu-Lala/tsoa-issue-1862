@@ -1,4 +1,4 @@
-# tsoa-bug
+# tsoa-issue-1862
 
 This repository contains two copies of the same Express + TypeScript + tsoa project:
 
@@ -6,6 +6,10 @@ This repository contains two copies of the same Express + TypeScript + tsoa proj
 - `node24`
 
 The goal is to show a behavior difference when running the exact same code with two different dependency sets.
+
+## Issue ref
+
+See https://github.com/lukeautry/tsoa/issues/1862
 
 ## Summary
 
@@ -51,16 +55,16 @@ There was a problem resolving type of 'JSONSchema7Type'.
 There was a problem resolving type of 'JSONSchema7'.
 Generate routes error.
  TypeError: Cannot use 'in' operator to search for 'typeParameters' in undefined
-    at TypeResolver.typeArgumentsToContext (/tsoa-bug/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:911:49)
-    at TypeResolver.getModelInheritedProperties (/tsoa-bug/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:957:37)
-    at TypeResolver.getModelReference (/tsoa-bug/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:804:42)
-    at calcReferenceType (/tsoa-bug/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:747:50)
-    at TypeResolver.getReferenceType (/tsoa-bug/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:760:24)
-    at TypeResolver.resolveTypeReferenceNode (/tsoa-bug/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:466:21)
-    at TypeResolver.resolve (/tsoa-bug/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:291:21)
-    at /tsoa-bug/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:85:92
+    at TypeResolver.typeArgumentsToContext (/tsoa-issue-1862/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:911:49)
+    at TypeResolver.getModelInheritedProperties (/tsoa-issue-1862/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:957:37)
+    at TypeResolver.getModelReference (/tsoa-issue-1862/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:804:42)
+    at calcReferenceType (/tsoa-issue-1862/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:747:50)
+    at TypeResolver.getReferenceType (/tsoa-issue-1862/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:760:24)
+    at TypeResolver.resolveTypeReferenceNode (/tsoa-issue-1862/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:466:21)
+    at TypeResolver.resolve (/tsoa-issue-1862/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:291:21)
+    at /tsoa-issue-1862/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:85:92
     at Array.map (<anonymous>)
-    at TypeResolver.resolve (/tsoa-bug/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:84:47)
+    at TypeResolver.resolve (/tsoa-issue-1862/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:84:47)
 ```
 
 ## Generate a diff between both folders
