@@ -143,4 +143,4 @@ vite.config.ts.timestamp-*
 .vite/
 
 # Generated tsoa routes
-build/routes/
+build
