@@ -1,10 +1,13 @@
 {
     "extends": "@tsconfig/node24/tsconfig.json",
     "compilerOptions": {
-        "rootDir": "src",
+        "experimentalDecorators": true,
+        "emitDecoratorMetadata": true,
+        "rootDir": ".",
         "outDir": "dist"
     },
     "include": [
-        "src"
+        "src",
+        "build/routes"
     ]
 }

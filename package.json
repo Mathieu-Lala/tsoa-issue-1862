@@ -3,15 +3,19 @@
   "version": "1.0.0",
   "description": "",
   "type": "module",
-  "main": "dist/server.js",
+  "main": "dist/src/server.js",
   "scripts": {
-    "dev": "tsx src/server.ts",
-    "build": "tsc",
-    "start": "node dist/server.js"
+    "dev": "npm run tsoa:routes && tsx src/server.ts",
+    "build": "npm run tsoa && tsc",
+    "tsoa": "tsoa spec-and-routes",
+    "tsoa:spec": "tsoa spec",
+    "tsoa:routes": "tsoa routes",
+    "start": "node dist/src/server.js"
   },
   "author": "",
   "dependencies": {
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "tsoa": "^6.6.0"
   },
   "devDependencies": {
     "@tsconfig/node24": "^24.0.4",
