@@ -1,22 +1,18 @@
 # tsoa-bug
 
 ```sh
-diff -ruN --exclude=node_modules node22 node24 > node22-node24.diff
-```
-
-```sh
 cd node22
 npm install
 npm run dev
+> tsoa spec-and-routes && tsx src/server.ts
+
+Server listening on http://localhost:3000
 ```
 
 ```sh
 cd node24
 npm install
 npm run dev
-```
-
-```sh
 > tsoa spec-and-routes && tsx src/server.ts
 
 There was a problem resolving type of 'JSONSchema7Array'.
@@ -34,4 +30,8 @@ Generate routes error.
     at /tsoa-bug/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:85:92
     at Array.map (<anonymous>)
     at TypeResolver.resolve (/tsoa-bug/node24/node_modules/@tsoa/cli/dist/metadataGeneration/typeResolver.js:84:47)
+```
+
+```sh
+diff -ruN --exclude=node_modules node22 node24 > node22-node24.diff
 ```
