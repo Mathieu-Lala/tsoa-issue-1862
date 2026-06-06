@@ -5,12 +5,7 @@
   "type": "module",
   "main": "dist/src/server.js",
   "scripts": {
-    "dev": "npm run tsoa:routes && tsx src/server.ts",
-    "build": "npm run tsoa && tsc",
-    "tsoa": "tsoa spec-and-routes",
-    "tsoa:spec": "tsoa spec",
-    "tsoa:routes": "tsoa routes",
-    "start": "node dist/src/server.js"
+    "dev": "tsoa spec-and-routes && tsx src/server.ts"
   },
   "author": "",
   "dependencies": {
@@ -23,7 +18,7 @@
     "@types/express": "^5.0.6",
     "@types/json-schema": "^7.0.15",
     "@types/node": "^24.13.1",
-    "tsx": "^4.20.6",
+    "tsx": "^4.22.4",
     "typescript": "^6.0.3"
   }
 }
